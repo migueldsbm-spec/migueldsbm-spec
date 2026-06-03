@@ -30,16 +30,6 @@ Busco oportunidades para crescer profissionalmente na área de tecnologia, aplic
 
 ---
 
-# 📌 Projetos
-
-🔹 Automação para WhatsApp
-🔹 Web Scraping com Python
-🔹 API REST com Python
-🔹 Site modelo PetShop
-🔹 Automações com Selenium
-
----
-
 # 📫 Contato
 
 📧 [migueldsbm@gmail.com](mailto:migueldsbm@gmail.com)
